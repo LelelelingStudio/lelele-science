@@ -21,4 +21,13 @@
     --card-shadow-hover: 0 16px 40px rgba(35, 70, 190, .35);
     --modal-bg: rgba(22, 29, 64, .96);
     --blur-card: 12px;
+
+    /* 灵动岛：深色玻璃，浅色文字 */
+    --lg-tint: 20, 28, 72;
+    --lg-edge: .42;
+    --lg-shadow: 0 14px 36px rgba(0, 0, 0, .48);
+    --lg-text: #f2f5ff;
+    --lg-btn-bg: rgba(255, 255, 255, .12);
+    --lg-chip-bg: rgba(255, 255, 255, .10);
+    --lg-chip-border: rgba(150, 178, 255, .26);
 }

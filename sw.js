@@ -1,5 +1,5 @@
 /* 极简离线壳：预缓存内核与入口页，data/ 永远走网络 */
-const CACHE = 'lg-science-v2';
+const CACHE = 'lg-science-v3';
 const CORE = [
     './', 'index.html', 'long.html', 'shorts.html', 'about.html',
     'core/tokens.css', 'core/base.css', 'core/nav.css', 'core/video.css',

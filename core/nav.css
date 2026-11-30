@@ -52,11 +52,12 @@ body.lg-island-on .top-bar { opacity: 0; pointer-events: none; }
     width: min(520px, calc(100% - 24px));
     padding: 9px 12px; border-radius: var(--radius-pill);
     background: linear-gradient(180deg,
-        rgba(255, 255, 255, var(--lg-a1, .92)) 0%,
-        rgba(255, 255, 255, var(--lg-a2, .78)) 52%,
-        rgba(255, 255, 255, var(--lg-a3, .70)) 100%);
+        rgba(var(--lg-tint, 255, 255, 255), var(--lg-a1, .92)) 0%,
+        rgba(var(--lg-tint, 255, 255, 255), var(--lg-a2, .78)) 52%,
+        rgba(var(--lg-tint, 255, 255, 255), var(--lg-a3, .70)) 100%);
     border: 1px solid rgba(255, 255, 255, var(--lg-edge, .55));
-    box-shadow: 0 10px 30px rgba(15, 23, 42, .10);
+    box-shadow: var(--lg-shadow, 0 10px 30px rgba(15, 23, 42, .10));
+    color: var(--lg-text, var(--text-main));
     -webkit-backdrop-filter: blur(var(--lg-blur, 12px)) saturate(1.15);
     backdrop-filter: blur(var(--lg-blur, 12px)) saturate(1.15);
     transform: translate(-50%, calc(-100% - 24px));
@@ -70,10 +71,15 @@ body.lg-island-on .top-bar { opacity: 0; pointer-events: none; }
 }
 .lg-island-row { display: flex; align-items: center; gap: 10px; }
 .lg-island-logo { width: 26px; height: 26px; border-radius: 8px; flex: 0 0 auto; object-fit: contain; }
-.lg-island-title { font-weight: 800; font-size: .92rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lg-island-title {
+    font-weight: 800; font-size: .95rem; letter-spacing: .01em;
+    color: var(--lg-text, var(--text-main)); text-decoration: none;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
 .lg-island-btn {
     width: 34px; height: 34px; flex: 0 0 auto; border: 0; border-radius: 50%;
-    background: var(--primary-soft); color: var(--text-main); font-size: .95rem; cursor: pointer;
+    background: var(--lg-btn-bg, var(--primary-soft)); color: var(--lg-text, var(--text-main));
+    font-size: .95rem; cursor: pointer; transition: background .2s ease, color .2s ease;
 }
 .lg-island-btn:hover { background: var(--primary); color: var(--text-inverse); }
 .lg-island-more { display: none; gap: 8px; flex-wrap: wrap; padding-top: 8px; }
@@ -81,7 +87,8 @@ body.lg-island-on .top-bar { opacity: 0; pointer-events: none; }
 .lg-chip {
     display: inline-flex; align-items: center; gap: 5px;
     padding: 6px 10px; border-radius: var(--radius-pill);
-    background: rgba(255, 255, 255, .7); border: 1px solid var(--card-border);
+    background: var(--lg-chip-bg, rgba(255, 255, 255, .7)); border: 1px solid var(--lg-chip-border, var(--card-border));
+    color: var(--lg-text, var(--text-main));
     font-size: .76rem; font-weight: 600; cursor: pointer;
 }
 
