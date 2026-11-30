@@ -11,14 +11,14 @@
     --text-muted: #93a0c8;
     --text-inverse: #ffffff;
 
-    --bg: #0b1030;
-    --bg-gradient: radial-gradient(1200px 600px at 20% -10%, #1b2a6b 0%, transparent 60%),
-        radial-gradient(900px 500px at 90% 10%, #2a1b5e 0%, transparent 55%),
-        linear-gradient(180deg, #0b1030 0%, #080b22 100%);
-    --card-bg: rgba(255, 255, 255, .06);
-    --card-border: rgba(120, 150, 255, .22);
+    --bg: #131a44;
+    --bg-gradient: radial-gradient(1300px 650px at 20% -10%, #26377e 0%, transparent 62%),
+        radial-gradient(950px 520px at 90% 8%, #3a2470 0%, transparent 58%),
+        linear-gradient(180deg, #131a44 0%, #0e1334 60%, #0b0f2a 100%);
+    --card-bg: rgba(255, 255, 255, .085);
+    --card-border: rgba(134, 162, 255, .30);
     --card-shadow: 0 6px 22px rgba(0, 0, 0, .35);
     --card-shadow-hover: 0 16px 40px rgba(35, 70, 190, .35);
-    --modal-bg: rgba(14, 20, 48, .96);
+    --modal-bg: rgba(22, 29, 64, .96);
     --blur-card: 12px;
 }
