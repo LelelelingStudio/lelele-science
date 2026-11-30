@@ -2,61 +2,21 @@
   {
     "id": "ep01-ai-math",
     "type": "long",
-    "title_zh": "AI 开始做数学研究了？",
-    "title_en": "Can AI actually do math research?",
-    "cover": "img/long-1.jpg",
+    "title_zh": "AI 开始研究数学家的难题了？",
+    "title_en": "Can AI really do math research?",
+    "cover": "img/ep01-long.jpg",
     "date": "2026-11-29",
-    "duration": "8:24",
+    "duration": "3:16",
     "featured": true
   },
   {
-    "id": "sh01-photosynthesis",
+    "id": "sh-ep01-ai-math-zh",
     "type": "short",
-    "title_zh": "三秒看懂光合作用",
-    "title_en": "Photosynthesis in three seconds",
-    "cover": "img/short-1.jpg",
-    "date": "2026-11-26",
-    "duration": "0:38",
-    "featured": true
-  },
-  {
-    "id": "ep02-deep-sea",
-    "type": "long",
-    "title_zh": "深海为什么这么黑",
-    "title_en": "Why is the deep sea so dark?",
-    "cover": "img/long-2.jpg",
-    "date": "2026-11-20",
-    "duration": "11:07",
-    "featured": true
-  },
-  {
-    "id": "sh02-rainbow",
-    "type": "short",
-    "title_zh": "彩虹到底是怎么来的",
-    "title_en": "How a rainbow actually forms",
-    "cover": "img/short-2.jpg",
-    "date": "2026-11-18",
-    "duration": "0:42",
-    "featured": true
-  },
-  {
-    "id": "ep03-blue-sky",
-    "type": "long",
-    "title_zh": "天空为什么是蓝的",
-    "title_en": "Why is the sky blue?",
-    "cover": "img/long-3.jpg",
-    "date": "2026-11-08",
-    "duration": "6:12",
-    "featured": true
-  },
-  {
-    "id": "sh03-breath",
-    "type": "short",
-    "title_zh": "冬天呼出的白气是什么",
-    "title_en": "What is the mist of your breath?",
-    "cover": "img/short-3.jpg",
-    "date": "2026-11-02",
-    "duration": "0:35",
+    "title_zh": "AI 开始研究数学家的难题了？（竖版节选）",
+    "title_en": "Can AI really do math research? (Shorts cut)",
+    "cover": "img/ep01-short.png",
+    "date": "2026-11-30",
+    "duration": "2:46",
     "featured": true
   }
 ]

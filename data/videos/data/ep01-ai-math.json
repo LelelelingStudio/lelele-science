@@ -1,25 +1,30 @@
 {
   "id": "ep01-ai-math",
   "type": "long",
-  "title_zh": "AI 开始做数学研究了？",
-  "title_en": "Can AI actually do math research?",
+  "title_zh": "AI 开始研究数学家的难题了？",
+  "title_en": "Can AI really do math research?",
   "date": "2026-11-29",
-  "cover": "img/long-1.jpg",
-  "duration": "8:24",
-  "hook": "721 篇稿件、373 个系列被 AI 形式化了——但形式化不等于突破。",
-  "hook_en": "721 manuscripts and 373 series formalized by AI — but formalizing is not the same as discovering.",
-  "full_description": "这一期把一件事说清楚：AI 在数学里到底能做到哪一步。\n\n从「形式化」讲起——把一段已有的证明翻译成机器可逐步检验的语言。这一步 AI 已经做得不错，于是有人以为数学要被接管了。\n\n但形式化只是把别人走过的路重走一遍。真正的数学研究需要提出问题、猜一个方向、在无数条死路里选中一条。视频里我们对比了这两种工作的差别，也聊了为什么「AI 参与数学」目前更像一个非常快的助手，而不是一个会提问的合作者。",
-  "full_description_en": "This episode draws a clear line: how far AI actually gets in mathematics.\n\nIt starts with formalization — translating an existing proof into a language a machine can check step by step. AI is already decent at this, which made some people think mathematics is about to be taken over.\n\nBut formalizing is walking a road someone else already walked. Real mathematical research means asking the question, guessing a direction, and choosing one path out of countless dead ends. We compare the two kinds of work, and why “AI in mathematics” today looks like a very fast assistant rather than a collaborator who asks questions.",
+  "cover": "img/ep01-long.jpg",
+  "duration": "3:16",
+  "hook": "721 篇研究稿件、373 个主题系列、约 42% 的顶层结果已形式化——但 721 篇稿件不等于 721 个突破。",
+  "hook_en": "721 manuscripts, 373 topic families, roughly 42% of top-level results formalized — but 721 manuscripts is not 721 breakthroughs.",
+  "full_description": "这一期只回答一个问题：AI 到底能不能做数学研究。\n\n先说结论，分三层。已经确认：AI 能产出复杂的数学材料，Lean 形式化能让机器逐条核对逻辑。仍需逐项验证：那些具体结论还没有全部被独立确认。值得探索：AI 能不能稳定地帮数学家发现新定理。\n\n中间用一块白板讲清楚了数学的门槛——猜想是相信可能正确但还没证出来的命题，证明必须用严密逻辑一步一步推出结论；AI 像一位擅长阅读和推理的研究助手，但写得像模像样不等于真的证完了，一个关键步骤站不住，整个证明就会失效。\n\n最后落到一个真实项目：我 Fork 的 ai-math 仓库（上游为 OpenAI 的 math 仓库），里面 721 篇研究稿件归为 373 个主题系列，约 42% 的顶层结果已经完成形式化。但形式化只证明「逻辑链条没错」，不证明「这个命题值得信」。\n\n【本片全程由 AI 参与制作：脚本、白板画面、配音均为 AI 生成】",
+  "full_description_en": "This episode answers one question: can AI actually do mathematical research?\n\nThe conclusion comes in three layers. Confirmed: AI can produce complex mathematical material, and Lean formalization lets a machine check every logical step. Still to verify: those specific results have not all been independently confirmed. Worth exploring: can AI reliably help mathematicians find new theorems?\n\nAlong the way, a whiteboard explains what makes mathematics hard — a conjecture is something we believe is probably true but haven't proved; a proof must build the conclusion step by step with airtight logic. AI works like a research assistant that is very good at reading and reasoning, but writing something that looks like a paper is not the same as proving it: one weak step and the whole proof collapses.\n\nThen a real project: the ai-math repository I forked (upstream: OpenAI's math repository). It holds 721 research manuscripts grouped into 373 topic families, and roughly 42% of top-level results are formalized. But formalization only shows the logic chain is sound — not that the claim itself is worth believing.\n\n[This video was made with AI: script, whiteboard visuals and voice are all AI-generated.]",
   "sources": [
     {
       "platform": "youtube",
-      "embed": "",
-      "url": "https://www.youtube.com/@LeleleScience"
+      "embed": "https://www.youtube.com/embed/WIydXS5E8w0",
+      "url": "https://youtu.be/WIydXS5E8w0"
     },
     {
       "platform": "bilibili",
       "embed": "",
-      "url": "https://space.bilibili.com/"
+      "url": ""
+    },
+    {
+      "platform": "douyin",
+      "embed": "",
+      "url": ""
     }
   ]
 }

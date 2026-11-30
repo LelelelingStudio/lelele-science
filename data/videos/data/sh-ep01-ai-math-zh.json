@@ -1,0 +1,30 @@
+{
+  "id": "sh-ep01-ai-math-zh",
+  "type": "short",
+  "title_zh": "AI 开始研究数学家的难题了？（竖版节选）",
+  "title_en": "Can AI really do math research? (Shorts cut)",
+  "date": "2026-11-30",
+  "cover": "img/ep01-short.png",
+  "duration": "2:46",
+  "hook": "竖版完整保留开头与结论，剪掉了中间讲「AI 当研究助手」的那一段。",
+  "hook_en": "The vertical cut keeps the opening and the three-layer conclusion, and drops the middle section on AI as a research assistant.",
+  "full_description": "正片的竖版节选，1080×1920 / 60fps，带大字幕与固定标题，适合手机全屏观看。\n\n去掉了原片 1:14–1:44 讲「AI 像研究助手」的铺垫，其余章节按原顺序保留：开场自述、AI 能不能做数学研究、数学不只是计算、猜想与证明、为什么需要 Lean 验证、721 篇稿件的真实项目、以及最后的三层结论。\n\n想听完整版请到横屏正片。",
+  "full_description_en": "A vertical cut of the full episode, 1080×1920 at 60fps, with large burned-in subtitles and a fixed title — built for full-screen viewing on a phone.\n\nIt drops the 1:14–1:44 section about AI as a research assistant; everything else stays in order: the opening confession, whether AI can do math research, math is more than calculation, conjectures and proofs, why Lean verification matters, the real 721-manuscript project, and the three-layer conclusion.\n\nWatch the horizontal cut for the complete version.",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "https://www.youtube.com/embed/6sIXON6Npcs",
+      "url": "https://youtube.com/shorts/6sIXON6Npcs"
+    },
+    {
+      "platform": "douyin",
+      "embed": "",
+      "url": ""
+    },
+    {
+      "platform": "bilibili",
+      "embed": "",
+      "url": ""
+    }
+  ]
+}
