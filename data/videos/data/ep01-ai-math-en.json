@@ -1,0 +1,17 @@
+{
+  "id": "ep01-ai-math-en",
+  "type": "long",
+  "title_zh": "Can AI Really Do Math Research?",
+  "title_en": "Can AI Really Do Math Research?",
+  "date": "2026-11-30",
+  "cover": "img/ep01-long-en.jpg",
+  "duration": "3:16",
+  "hook": "721 manuscripts, 373 topic families, roughly 42% of top-level results formalized — but 721 manuscripts is not 721 breakthroughs.",
+  "hook_en": "721 manuscripts, 373 topic families, roughly 42% of top-level results formalized — but 721 manuscripts is not 721 breakthroughs.",
+  "full_description": "English narration of episode 01, with burned-in English subtitles.\n\nThe conclusion comes in three layers. Confirmed: AI can produce complex mathematical material, and Lean formalization lets a machine check every logical step. Still to verify: those specific results have not all been independently confirmed. Worth exploring: can AI reliably help mathematicians find new theorems?\n\nThe real project: the ai-math repository I forked (upstream: OpenAI's math repository) — 721 research manuscripts grouped into 373 topic families, roughly 42% of top-level results formalized. Formalization only shows the logic chain is sound — not that the claim itself is worth believing.\n\n[This video was made with AI: script, whiteboard visuals and voice are all AI-generated.]",
+  "full_description_en": "English narration of episode 01, with burned-in English subtitles.\n\nThe conclusion comes in three layers. Confirmed: AI can produce complex mathematical material, and Lean formalization lets a machine check every logical step. Still to verify: those specific results have not all been independently confirmed. Worth exploring: can AI reliably help mathematicians find new theorems?\n\nThe real project: the ai-math repository I forked (upstream: OpenAI's math repository) — 721 research manuscripts grouped into 373 topic families, roughly 42% of top-level results formalized. Formalization only shows the logic chain is sound — not that the claim itself is worth believing.\n\n[This video was made with AI: script, whiteboard visuals and voice are all AI-generated.]",
+  "sources": [
+    {"platform": "youtube", "embed": "https://www.youtube.com/embed/zAaN5yZgNFA", "url": "https://youtu.be/zAaN5yZgNFA"},
+    {"platform": "bilibili", "embed": "", "url": ""}
+  ]
+}

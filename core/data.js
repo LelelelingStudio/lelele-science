@@ -8,7 +8,7 @@
    ============================================================ */
 (function () {
     var TTL = 24 * 3600 * 1000;
-    var DATA_REV = 'r6';   // 数据结构变更时改这里，强制失效旧缓存
+    var DATA_REV = 'r7';   // 数据结构变更时改这里，强制失效旧缓存
     var LIST_URL = 'data/main_video_data.json';
     var DETAIL_BASE = 'data/videos/data/';
 

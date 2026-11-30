@@ -1,0 +1,17 @@
+{
+  "id": "sh-ep01-ai-math-en",
+  "type": "short",
+  "title_zh": "Can AI Really Do Math Research? (Shorts)",
+  "title_en": "Can AI Really Do Math Research? (Shorts)",
+  "date": "2026-11-30",
+  "cover": "img/ep01-short-en.jpg",
+  "duration": "2:46",
+  "hook": "Vertical cut of episode 01 with English narration and burned-in English subtitles.",
+  "hook_en": "Vertical cut of episode 01 with English narration and burned-in English subtitles.",
+  "full_description": "The vertical cut keeps the opening and the three-layer conclusion, and drops the middle section on AI as a research assistant.\n\nFormat: 1080×1920 at 60fps, large subtitles, channel banner fixed at the bottom.\n\nWatch the horizontal cut for the complete version.",
+  "full_description_en": "The vertical cut keeps the opening and the three-layer conclusion, and drops the middle section on AI as a research assistant.\n\nFormat: 1080×1920 at 60fps, large subtitles, channel banner fixed at the bottom.\n\nWatch the horizontal cut for the complete version.",
+  "sources": [
+    {"platform": "youtube", "embed": "https://www.youtube.com/embed/M6tbHT1dNM0", "url": "https://youtube.com/shorts/M6tbHT1dNM0"},
+    {"platform": "douyin", "embed": "", "url": ""}
+  ]
+}
