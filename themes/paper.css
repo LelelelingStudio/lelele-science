@@ -1,0 +1,20 @@
+/* ============================================================
+   themes/paper.css —— 米黄纸感主题（列表 / 播放 / 关于页）
+   变量已在 tokens.css 定义，这里只做纸感细节强化
+   ============================================================ */
+:root {
+    --paper-grain: repeating-linear-gradient(0deg, rgba(150, 128, 96, .035) 0 1px, transparent 1px 3px),
+        repeating-linear-gradient(90deg, rgba(150, 128, 96, .03) 0 1px, transparent 1px 3px);
+}
+
+body {
+    background-color: #f5ebd7;
+    background-image: var(--paper-grain), var(--bg-gradient);
+    background-attachment: fixed;
+}
+
+/* 页脚在纸面上更轻 */
+.common-footer {
+    border-top-color: rgba(150, 128, 96, .22);
+    color: #8a7f70;
+}

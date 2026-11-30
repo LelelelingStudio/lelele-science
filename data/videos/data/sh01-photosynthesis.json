@@ -1,0 +1,25 @@
+{
+  "id": "sh01-photosynthesis",
+  "type": "short",
+  "title_zh": "三秒看懂光合作用",
+  "title_en": "Photosynthesis in three seconds",
+  "date": "2026-11-26",
+  "cover": "img/short-1.jpg",
+  "duration": "0:38",
+  "hook": "叶子不是在「吃」阳光，是在用光把水和二氧化碳拆开重装。",
+  "hook_en": "A leaf isn’t eating sunlight — it’s using light to take water and CO₂ apart and rebuild them.",
+  "full_description": "一句话版本：光打中叶绿素，能量把水分子拆开， hydrogen 和二氧化碳合成糖，氧气被放出来当副产品。\n\n所以我们呼吸的氧，本质上是植物「扔掉的那部分」。",
+  "full_description_en": "The one-line version: light hits chlorophyll, the energy splits water, hydrogen plus CO₂ becomes sugar, and oxygen is released as the leftover.\n\nSo the oxygen we breathe is, essentially, the part plants threw away.",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "",
+      "url": "https://www.youtube.com/@LeleleScience"
+    },
+    {
+      "platform": "douyin",
+      "embed": "",
+      "url": "https://www.douyin.com/"
+    }
+  ]
+}

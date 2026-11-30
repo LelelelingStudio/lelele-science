@@ -1,0 +1,25 @@
+{
+  "id": "ep02-deep-sea",
+  "type": "long",
+  "title_zh": "深海为什么这么黑",
+  "title_en": "Why is the deep sea so dark?",
+  "date": "2026-11-20",
+  "cover": "img/long-2.jpg",
+  "duration": "11:07",
+  "hook": "阳光到 200 米就基本消失了，可深海生物自己会发光。",
+  "hook_en": "Sunlight is gone by 200 metres — yet deep-sea life makes its own light.",
+  "full_description": "光在水里衰减得比在空气里快得多。视频从海水的吸收光谱讲起：红光最先被吃掉，蓝光走得最远，所以深海不是「没有颜色」，而是只剩一层极暗的蓝。\n\n再往下，是生物发光的世界。超过一半的深海生物能自己发光，用来诱捕、伪装、报警或者求偶。我们看了几种典型的光信号，也解释了为什么潜水器的探照灯一开，周围的世界会突然变得完全不一样。",
+  "full_description_en": "Light decays in water far faster than in air. We start from the absorption spectrum of seawater: red goes first, blue travels furthest — so the deep sea is not colourless, it is a thin layer of very dim blue.\n\nFurther down is a world of bioluminescence. More than half of deep-sea creatures can produce their own light, to lure, camouflage, alarm or court. We look at a few typical signals, and why turning on a submersible’s lamp makes the surrounding world look completely different.",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "",
+      "url": "https://www.youtube.com/@LeleleScience"
+    },
+    {
+      "platform": "bilibili",
+      "embed": "",
+      "url": "https://space.bilibili.com/"
+    }
+  ]
+}

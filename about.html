@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh" data-lang="zh" data-theme="paper"
+      data-title-zh="了了了科学 · 关于"
+      data-title-en="Lelele Science · About">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="关于了了了科学 —— 了了了岭工作室的科普频道。">
+<title>关于 · 了了了科学</title>
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<script src="core/theme-init.js"></script>
+<link rel="stylesheet" href="core/tokens.css">
+<link rel="stylesheet" href="themes/paper.css">
+<link rel="stylesheet" href="core/base.css">
+<link rel="stylesheet" href="core/nav.css">
+<style>
+.about-head { margin: 32px 0 26px; }
+.about-head h1 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); font-weight: 850; letter-spacing: -.02em; }
+.about-head p { margin-top: 10px; color: var(--text-muted); font-size: .95rem; max-width: 46em; }
+
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); gap: 22px; align-items: start; }
+
+.panel { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-card); box-shadow: var(--card-shadow); padding: 24px; }
+.panel h2 { font-size: 1.02rem; font-weight: 800; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.panel p { font-size: .93rem; line-height: 1.85; color: var(--text-main); }
+.panel p + p { margin-top: 12px; }
+
+.fact { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--card-border); font-size: .86rem; }
+.fact:last-child { border-bottom: 0; }
+.fact span:last-child { color: var(--text-muted); text-align: right; }
+
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.link-btn {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 15px; border-radius: var(--radius-pill);
+    border: 1px solid var(--card-border); background: var(--card-bg);
+    font-size: .86rem; font-weight: 650;
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.link-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+.quote {
+    margin-top: 18px;
+    padding: 16px 18px;
+    border-left: 3px solid var(--primary);
+    background: var(--primary-soft);
+    border-radius: 0 12px 12px 0;
+    font-size: .9rem;
+    line-height: 1.8;
+    color: var(--text-main);
+}
+.legal { margin-top: 22px; font-size: .8rem; color: var(--text-muted); line-height: 1.9; }
+
+.topics { margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+.topics li { display: flex; gap: 10px; font-size: .88rem; line-height: 1.7; color: var(--text-muted); }
+.topics b { color: var(--text-main); font-weight: 750; }
+.dotmark { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); flex: 0 0 auto; margin-top: .55em; }
+
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body data-page="about">
+<header class="top-bar" data-topbar></header>
+
+<main class="wrap">
+  <div class="about-head">
+    <h1>
+      <span class="zh-inline">关于了了了科学</span>
+      <span class="en-inline">About Lelele Science</span>
+    </h1>
+    <p>
+      <span class="zh-inline">一个把科学、技术与自然里的东西，拆开讲清楚的频道。</span>
+      <span class="en-inline">A channel that takes science, tech and nature apart and explains it plainly.</span>
+    </p>
+  </div>
+
+  <div class="about-grid">
+    <section class="panel">
+      <h2>📡 <span class="zh-inline">频道简介</span><span class="en-inline">The channel</span></h2>
+      <p>
+        <span class="zh-inline">闲的没事随便发点科学，不固定更新，纯业余爱好。</span>
+        <span class="en-inline">Casually posting some science when there’s time. No fixed schedule — it’s a hobby, pure and simple.</span>
+      </p>
+      <p>
+        <span class="zh-inline">内容分两类：16:9 的横屏长视频，用来把一个原理从头讲到尾；9:16 的 Shorts，用几十秒抓住一个现象最关键的瞬间。同一个想法有时两种都拍。</span>
+        <span class="en-inline">Two formats: 16:9 long videos that take one idea from start to finish, and 9:16 Shorts that catch the key moment of a phenomenon in tens of seconds. Some ideas get both.</span>
+      </p>
+      <div class="quote">
+        <span class="zh-inline">「把复杂的事，讲成看得懂的样子。」</span>
+        <span class="en-inline">“Complex things, explained simply.”</span>
+      </div>
+
+      <ul class="topics">
+        <li>
+          <span class="dotmark"></span>
+          <span><span class="zh-inline"><b>原理拆解</b> —— 一件事为什么会这样，从头讲到尾。</span><span class="en-inline"><b>Mechanism</b> — why a thing behaves the way it does, start to finish.</span></span>
+        </li>
+        <li>
+          <span class="dotmark"></span>
+          <span><span class="zh-inline"><b>现象速览</b> —— 几十秒，抓住最关键的那一刻。</span><span class="en-inline"><b>Snapshots</b> — tens of seconds, the one moment that matters.</span></span>
+        </li>
+        <li>
+          <span class="dotmark"></span>
+          <span><span class="zh-inline"><b>工具与数据</b> —— 手上的设备、屏幕里的数字，也能讲清楚。</span><span class="en-inline"><b>Tools &amp; numbers</b> — the devices in your hands and the numbers on screen.</span></span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>🏠 <span class="zh-inline">工作室</span><span class="en-inline">Studio</span></h2>
+      <div class="fact">
+        <span><span class="zh-inline">出品</span><span class="en-inline">Produced by</span></span>
+        <span><span class="zh-inline">了了了岭工作室</span><span class="en-inline">Leleleling Studio</span></span>
+      </div>
+      <div class="fact">
+        <span><span class="zh-inline">更新</span><span class="en-inline">Schedule</span></span>
+        <span><span class="zh-inline">不固定</span><span class="en-inline">Irregular</span></span>
+      </div>
+      <div class="fact">
+        <span><span class="zh-inline">形态</span><span class="en-inline">Formats</span></span>
+        <span><span class="zh-inline">Long 16:9 / Shorts 9:16</span><span class="en-inline">Long 16:9 / Shorts 9:16</span></span>
+      </div>
+
+      <div class="links">
+        <a class="link-btn" href="https://www.youtube.com/@LeleleScience" target="_blank" rel="noopener">▶ YouTube</a>
+        <a class="link-btn" href="https://space.bilibili.com/" target="_blank" rel="noopener">B 站</a>
+        <a class="link-btn" href="https://leleleling.site" target="_blank" rel="noopener">
+          <span class="zh-inline">工作室主页</span><span class="en-inline">Studio site</span>
+        </a>
+      </div>
+
+      <div class="legal">
+        <span class="zh-inline">联系：在各平台频道下留言即可。</span>
+        <span class="en-inline">Contact: leave a comment on any of the channels.</span>
+        <br>
+        <span class="zh-inline">除特别标注外，本站内容版权归了了了岭工作室所有。</span>
+        <span class="en-inline">Unless noted otherwise, all content © Leleleling Studio.</span>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="core/config.js"></script>
+<script src="core/i18n.js"></script>
+<script src="core/topbar.js"></script>
+<script src="core/nav.js"></script>
+<script src="core/footer.js"></script>
+</body>
+</html>

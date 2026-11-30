@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh" data-lang="zh" data-theme="sky"
+      data-title-zh="了了了科学 · 把复杂的事讲成看得懂的样子"
+      data-title-en="Lelele Science · Complex things, explained simply">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="了了了科学 Lelele Science —— 了了了岭工作室的科普频道，横屏长视频与 Shorts 竖屏短视频，把科学、技术与自然拆开讲给你听。">
+<title>了了了科学</title>
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<script src="core/theme-init.js"></script>
+<link rel="stylesheet" href="core/tokens.css">
+<link rel="stylesheet" href="themes/sky.css">
+<link rel="stylesheet" href="core/base.css">
+<link rel="stylesheet" href="core/nav.css">
+<link rel="stylesheet" href="core/video.css">
+<style>
+/* ---------- 首页：整幅星空 Banner 首屏 ---------- */
+.hero {
+    position: relative;
+    min-height: min(72vh, 620px);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+.hero__bg { position: absolute; inset: 0; }
+.hero__bg img { width: 100%; height: 100%; object-fit: cover; }
+.hero__bg::after {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+        linear-gradient(180deg, rgba(9, 12, 34, .10) 0%, rgba(9, 12, 34, .52) 55%, rgba(8, 11, 34, .97) 100%),
+        linear-gradient(90deg, rgba(9, 12, 34, .90) 0%, rgba(9, 12, 34, .38) 55%, rgba(9, 12, 34, .12) 100%);
+}
+.hero::before {
+    content: "";
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 18% 26%, rgba(255,255,255,.9), transparent 60%),
+        radial-gradient(1px 1px at 63% 18%, rgba(255,255,255,.75), transparent 60%),
+        radial-gradient(1.5px 1.5px at 42% 62%, rgba(255,255,255,.6), transparent 60%),
+        radial-gradient(1px 1px at 85% 70%, rgba(255,255,255,.7), transparent 60%),
+        radial-gradient(1px 1px at 10% 78%, rgba(255,255,255,.5), transparent 60%),
+        radial-gradient(1.5px 1.5px at 74% 44%, rgba(255,255,255,.65), transparent 60%);
+    opacity: .9;
+}
+.hero__inner {
+    position: relative; z-index: 2;
+    width: 100%;
+    padding: 60px 20px 46px;
+    color: #fff;
+}
+.hero__kicker { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; opacity: .7; }
+.hero__title {
+    font-size: clamp(1.8rem, 4.6vw, 3.1rem);
+    font-weight: 850;
+    letter-spacing: -.02em;
+    margin: 12px 0 10px;
+    max-width: 16em;
+    line-height: 1.18;
+}
+.hero__sub { max-width: 34em; opacity: .84; font-size: .96rem; line-height: 1.75; }
+.hero__actions { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
+.hero__actions .btn { background: #4b7bff; }
+.hero__actions .btn--ghost {
+    color: #fff;
+    border-color: rgba(255, 255, 255, .34);
+    background: rgba(255, 255, 255, .08);
+}
+.hero__actions .btn--ghost:hover { background: rgba(255, 255, 255, .16); color: #fff; }
+
+.home-body { padding-bottom: 10px; }
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--gap);
+}
+.feature-grid .vcard__cover { aspect-ratio: 16 / 9; }
+
+.entry-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); margin-top: 34px; }
+.entry {
+    position: relative; overflow: hidden;
+    border-radius: 20px;
+    padding: 26px 24px;
+    min-height: 170px;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, .12);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.entry:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(35, 70, 190, .35); }
+.entry--long { background: linear-gradient(140deg, #1b2a6b 0%, #0b1030 70%); }
+.entry--short { background: linear-gradient(140deg, #4a1f5e 0%, #160f33 70%); }
+.entry__kicker { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; opacity: .7; }
+.entry__title { font-size: 1.25rem; font-weight: 800; margin: 8px 0 4px; }
+.entry__sub { font-size: .84rem; opacity: .78; }
+.entry__arrow { position: absolute; right: 22px; top: 22px; font-size: 1.2rem; opacity: .6; }
+@media (max-width: 720px) { .entry-grid { grid-template-columns: 1fr; } .hero { min-height: 62vh; } }
+</style>
+</head>
+<body data-page="home">
+<header class="top-bar" data-topbar></header>
+
+<main>
+  <section class="hero">
+    <div class="hero__bg"><img src="img/hero-banner.jpg" alt=""></div>
+    <div class="hero__inner wrap">
+      <div class="hero__kicker">
+        <span class="zh-inline">了了了岭工作室 · 科普频道</span>
+        <span class="en-inline">Leleleling Studio · Science</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="zh-inline">把复杂的事，讲成看得懂的样子</span>
+        <span class="en-inline">Complex things, explained simply</span>
+      </h1>
+      <p class="hero__sub">
+        <span class="zh-inline">横屏长视频拆原理，竖屏 Shorts 抓瞬间。科学、技术与自然里那些「原来是这样」的时刻。</span>
+        <span class="en-inline">Long-form videos for the real mechanics, Shorts for the moment it clicks. Science, tech and nature — explained.</span>
+      </p>
+      <div class="hero__actions">
+        <a class="btn" href="long.html">
+          <span class="zh-inline">▶ 看横屏长视频</span><span class="en-inline">▶ Watch long videos</span>
+        </a>
+        <a class="btn btn--ghost" href="shorts.html">
+          <span class="zh-inline">Shorts 竖屏</span><span class="en-inline">Shorts</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap home-body">
+    <div class="section-head">
+      <h2><span class="zh-inline">精选</span><span class="en-inline">Featured</span></h2>
+      <a class="more" href="long.html">
+        <span class="zh-inline">全部横屏 →</span><span class="en-inline">All long →</span>
+      </a>
+    </div>
+    <div class="feature-grid" id="featured">
+      <div class="card skeleton" style="height:220px"></div>
+      <div class="card skeleton" style="height:220px"></div>
+      <div class="card skeleton" style="height:220px"></div>
+    </div>
+
+    <div class="entry-grid">
+      <a class="entry entry--long" href="long.html">
+        <span class="entry__arrow">↗</span>
+        <span class="entry__kicker">LONG · 16:9</span>
+        <span class="entry__title"><span class="zh-inline">横屏长视频</span><span class="en-inline">Long-form videos</span></span>
+        <span class="entry__sub"><span class="zh-inline">几分钟到十几分钟，把一个原理讲透</span><span class="en-inline">A few minutes to a quarter hour, one idea done properly</span></span>
+      </a>
+      <a class="entry entry--short" href="shorts.html">
+        <span class="entry__arrow">↗</span>
+        <span class="entry__kicker">SHORTS · 9:16</span>
+        <span class="entry__title"><span class="zh-inline">Shorts 竖屏</span><span class="en-inline">Shorts</span></span>
+        <span class="entry__sub"><span class="zh-inline">几十秒，一个现象说清楚</span><span class="en-inline">Tens of seconds, one phenomenon made clear</span></span>
+      </a>
+    </div>
+  </div>
+</main>
+
+<script src="core/config.js"></script>
+<script src="core/i18n.js"></script>
+<script src="core/topbar.js"></script>
+<script src="core/nav.js"></script>
+<script src="core/footer.js"></script>
+<script src="core/data.js"></script>
+<script src="core/feed.js"></script>
+<script>
+  window.LGFeed.mount({ el: '#featured', type: 'all', featured: true, limit: 6 });
+</script>
+</body>
+</html>

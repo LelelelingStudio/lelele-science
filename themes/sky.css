@@ -1,0 +1,24 @@
+/* ============================================================
+   themes/sky.css —— 星空深色主题（仅首页 index.html 使用）
+   覆盖 tokens 变量，让同一套组件在深色夜空下成立
+   ============================================================ */
+:root {
+    --primary: #4b7bff;
+    --primary-hover: #3566f0;
+    --primary-soft: rgba(75, 123, 255, .16);
+
+    --text-main: #e8edff;
+    --text-muted: #93a0c8;
+    --text-inverse: #ffffff;
+
+    --bg: #0b1030;
+    --bg-gradient: radial-gradient(1200px 600px at 20% -10%, #1b2a6b 0%, transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, #2a1b5e 0%, transparent 55%),
+        linear-gradient(180deg, #0b1030 0%, #080b22 100%);
+    --card-bg: rgba(255, 255, 255, .06);
+    --card-border: rgba(120, 150, 255, .22);
+    --card-shadow: 0 6px 22px rgba(0, 0, 0, .35);
+    --card-shadow-hover: 0 16px 40px rgba(35, 70, 190, .35);
+    --modal-bg: rgba(14, 20, 48, .96);
+    --blur-card: 12px;
+}

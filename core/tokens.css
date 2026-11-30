@@ -1,0 +1,41 @@
+/* ============================================================
+   tokens.css —— 了了了科学 · 设计变量（默认米黄纸感）
+   规则：只改这里的变量；首页星空主题在 themes/sky.css 覆盖
+   ============================================================ */
+:root {
+    /* 主色：品牌蓝，按钮 / 高亮 / 选中态 */
+    --primary: #2f6bed;
+    --primary-hover: #2357cc;
+    --primary-soft: rgba(47, 107, 237, .10);
+    /* 强调色：链接、角标 */
+    --accent: #c2410c;
+
+    /* 文字 */
+    --text-main: #3a3a3a;
+    --text-muted: #7b7268;
+    --text-inverse: #ffffff;
+
+    /* 背景 / 卡片：米黄纸感 */
+    --bg: #f5ebd7;
+    --bg-gradient: linear-gradient(160deg, #f8f0df 0%, #f3e7cf 100%);
+    --card-bg: rgba(255, 252, 244, .82);
+    --card-border: rgba(150, 128, 96, .18);
+    --card-shadow: 0 4px 14px rgba(92, 72, 44, .08);
+    --card-shadow-hover: 0 14px 32px rgba(92, 72, 44, .16);
+    --modal-bg: rgba(255, 251, 242, .96);
+
+    /* 语义 */
+    --danger: #c0392b;
+    --ok: #2f7d4f;
+
+    /* 尺度 */
+    --radius-card: 18px;
+    --radius-pill: 999px;
+    --blur-card: 10px;
+    --max-width: 1180px;
+    --gap: 18px;
+    --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Helvetica Neue', Arial, sans-serif;
+
+    /* 封面兜底渐变 */
+    --cover-fallback: linear-gradient(140deg, #223a6b 0%, #0d1730 100%);
+}

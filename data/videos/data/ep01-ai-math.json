@@ -1,0 +1,25 @@
+{
+  "id": "ep01-ai-math",
+  "type": "long",
+  "title_zh": "AI 开始做数学研究了？",
+  "title_en": "Can AI actually do math research?",
+  "date": "2026-11-29",
+  "cover": "img/long-1.jpg",
+  "duration": "8:24",
+  "hook": "721 篇稿件、373 个系列被 AI 形式化了——但形式化不等于突破。",
+  "hook_en": "721 manuscripts and 373 series formalized by AI — but formalizing is not the same as discovering.",
+  "full_description": "这一期把一件事说清楚：AI 在数学里到底能做到哪一步。\n\n从「形式化」讲起——把一段已有的证明翻译成机器可逐步检验的语言。这一步 AI 已经做得不错，于是有人以为数学要被接管了。\n\n但形式化只是把别人走过的路重走一遍。真正的数学研究需要提出问题、猜一个方向、在无数条死路里选中一条。视频里我们对比了这两种工作的差别，也聊了为什么「AI 参与数学」目前更像一个非常快的助手，而不是一个会提问的合作者。",
+  "full_description_en": "This episode draws a clear line: how far AI actually gets in mathematics.\n\nIt starts with formalization — translating an existing proof into a language a machine can check step by step. AI is already decent at this, which made some people think mathematics is about to be taken over.\n\nBut formalizing is walking a road someone else already walked. Real mathematical research means asking the question, guessing a direction, and choosing one path out of countless dead ends. We compare the two kinds of work, and why “AI in mathematics” today looks like a very fast assistant rather than a collaborator who asks questions.",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "",
+      "url": "https://www.youtube.com/@LeleleScience"
+    },
+    {
+      "platform": "bilibili",
+      "embed": "",
+      "url": "https://space.bilibili.com/"
+    }
+  ]
+}
