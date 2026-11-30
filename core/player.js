@@ -23,6 +23,15 @@
         var p = (platform || '').toLowerCase();
 
         if (p === 'youtube') {
+            /* 没填 embed 时，自动从 url 里抽视频 ID（含 /shorts/ 形式） */
+            if (!embed && url) {
+                var um = url.match(/[?&]v=([A-Za-z0-9_-]{6,})/)
+                    || url.match(/youtu\.be\/([A-Za-z0-9_-]{6,})/)
+                    || url.match(/\/shorts\/([A-Za-z0-9_-]{6,})/)
+                    || url.match(/\/embed\/([A-Za-z0-9_-]{6,})/)
+                    || url.match(/^([A-Za-z0-9_-]{11})$/);
+                if (um) embed = um[1];
+            }
             if (!embed) return '';
             if (/^https?:\/\//i.test(embed)) {
                 if (embed.indexOf('/embed/') !== -1) return embed + (embed.indexOf('?') === -1 ? '?rel=0' : '&rel=0');
@@ -37,6 +46,10 @@
         }
 
         if (p === 'bilibili') {
+            if (!embed && url) {
+                var bm = url.match(/\/video\/(BV[0-9A-Za-z]{10})/) || url.match(/(BV[0-9A-Za-z]{10})/);
+                if (bm) embed = bm[1];
+            }
             if (!embed) return '';
             if (/^https?:\/\//i.test(embed)) return embed;
             /* 纯 BV 号 */

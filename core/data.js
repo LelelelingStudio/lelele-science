@@ -8,6 +8,7 @@
    ============================================================ */
 (function () {
     var TTL = 24 * 3600 * 1000;
+    var DATA_REV = 'r5';   // 数据结构变更时改这里，强制失效旧缓存
     var LIST_URL = 'data/main_video_data.json';
     var DETAIL_BASE = 'data/videos/data/';
 
@@ -37,7 +38,7 @@
             });
         },
         detail: function (id) {
-            var key = 'lg_video_' + id;
+            var key = 'lg_video_' + DATA_REV + '_' + id;
             var hit = readCache(key);
             if (hit) return Promise.resolve(hit);
             return fetch(DETAIL_BASE + encodeURIComponent(id) + '.json', { cache: 'no-store' })
