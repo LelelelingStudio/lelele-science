@@ -19,7 +19,7 @@
         a.href = 'player.html?id=' + encodeURIComponent(it.id) + '&lang=' + window.LG.lang;
         a.innerHTML =
             '<div class="vcard__cover">' +
-                (it.cover ? '<img src="' + it.cover + '" alt="" loading="lazy">' : '') +
+                (it.cover ? '<img src="' + it.cover + '" alt="" loading="lazy" decoding="async">' : '') +
                 (it.duration ? '<span class="duration-badge">' + it.duration + '</span>' : '') +
             '</div>' +
             '<div class="vcard__body">' +
@@ -47,7 +47,7 @@
         a.href = 'folder.html?ep=' + encodeURIComponent(s.id) + '&lang=' + window.LG.lang;
         a.innerHTML =
             '<div class="folder__cover">' +
-                (cover ? '<img src="' + cover + '" alt="" loading="lazy">' : '') +
+                (cover ? '<img src="' + cover + '" alt="" loading="lazy" decoding="async">' : '') +
                 '<span class="folder__count">' + count + (en ? ' videos' : ' 条') + '</span>' +
             '</div>' +
             '<div class="folder__body">' +

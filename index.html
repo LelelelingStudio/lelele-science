@@ -11,12 +11,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="apple-touch-icon" href="img/favicon-180.png">
-<script src="core/theme-init.js?v=10"></script>
-<link rel="stylesheet" href="core/tokens.css?v=10">
+<script src="core/theme-init.js?v=11"></script>
+<link rel="preload" as="image" href="img/hero-banner.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="img/channel-banner.jpg">
+<link rel="stylesheet" href="core/tokens.css?v=11">
 <link rel="stylesheet" href="themes/sky.css">
-<link rel="stylesheet" href="core/base.css?v=10">
-<link rel="stylesheet" href="core/nav.css?v=10">
-<link rel="stylesheet" href="core/video.css?v=10">
+<link rel="stylesheet" href="core/base.css?v=11">
+<link rel="stylesheet" href="core/nav.css?v=11">
+<link rel="stylesheet" href="core/video.css?v=11">
 <style>
 /* ---------- 首页：整幅星空 Banner 首屏 ---------- */
 .hero {
@@ -119,9 +121,9 @@
 
 <main>
   <section class="hero">
-    <div class="hero__bg"><img src="img/hero-banner.jpg" alt=""></div>
+    <div class="hero__bg"><img src="img/hero-banner.jpg" alt="" width="1400" height="787" decoding="async" fetchpriority="high"></div>
     <div class="hero__inner wrap">
-      <div class="hero__banner"><img src="img/channel-banner.jpg" alt="了了了科学 Lelele Science 频道 banner"></div>
+      <div class="hero__banner"><img src="img/channel-banner.jpg" alt="了了了科学 Lelele Science 频道 banner" width="1080" height="431" decoding="async"></div>
       <div class="hero__kicker">
         <span class="zh-inline">了了了岭工作室 · 科普频道</span>
         <span class="en-inline">Leleleling Studio · Science</span>
@@ -195,13 +197,13 @@
   </div>
 </main>
 
-<script src="core/config.js?v=10"></script>
-<script src="core/i18n.js?v=10"></script>
-<script src="core/topbar.js?v=10"></script>
-<script src="core/nav.js?v=10"></script>
-<script src="core/footer.js?v=10"></script>
-<script src="core/data.js?v=10"></script>
-<script src="core/feed.js?v=10"></script>
+<script src="core/config.js?v=11"></script>
+<script src="core/i18n.js?v=11"></script>
+<script src="core/topbar.js?v=11"></script>
+<script src="core/nav.js?v=11"></script>
+<script src="core/footer.js?v=11"></script>
+<script src="core/data.js?v=11"></script>
+<script src="core/feed.js?v=11"></script>
 <script>
   window.LGFeed.mountLatest({ el: '#latest' });
   window.LGFeed.mountPicks({ el: '#picks', count: 3 });
