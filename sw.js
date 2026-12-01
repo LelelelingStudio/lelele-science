@@ -1,12 +1,12 @@
 /* 极简离线壳：预缓存内核与入口页，data/ 永远走网络 */
-const CACHE = 'lg-science-v6';
+const CACHE = 'lg-science-v12';
 const CORE = [
-    './', 'index.html', 'long.html', 'shorts.html', 'about.html',
+    './', 'index.html', 'long.html', 'shorts.html', 'folder.html', 'about.html',
     'core/tokens.css', 'core/base.css', 'core/nav.css', 'core/video.css',
     'themes/paper.css', 'themes/sky.css',
     'core/config.js', 'core/i18n.js', 'core/topbar.js', 'core/nav.js',
     'core/footer.js', 'core/data.js', 'core/feed.js', 'core/player.js',
-    'core/shorts.js', 'core/theme-init.js', 'img/logo.svg', 'img/favicon-32.png', 'img/favicon-192.png', 'img/channel-banner.jpg', 'img/ep01-long.jpg', 'img/ep01-short.jpg'
+    'core/shorts.js', 'core/theme-init.js', 'img/logo.svg', 'img/favicon-32.png', 'img/favicon-192.png', 'img/channel-banner.jpg', 'img/ep01-long.jpg', 'img/ep01-short.jpg', 'img/ep02-long.jpg', 'img/ep02-long-en.jpg', 'img/ep02-short.jpg', 'img/ep02-short-en.jpg'
 ];
 
 self.addEventListener('install', e => {

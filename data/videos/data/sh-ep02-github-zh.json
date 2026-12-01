@@ -1,0 +1,20 @@
+{
+  "id": "sh-ep02-github-zh",
+  "type": "short",
+  "title_zh": "Git 和 GitHub 的区别，53 秒讲清楚",
+  "title_en": "Git vs GitHub in 53 seconds",
+  "date": "2026-12-01",
+  "cover": "img/ep02-short.jpg",
+  "duration": "0:53",
+  "hook": "一句话：Git 是装在你电脑上的记录工具，GitHub 是把记录放到网上的网站。",
+  "hook_en": "One line: Git records on your computer, GitHub shares it online.",
+  "full_description": "竖版精简版，只讲最基础的部分：\nGit 是装在你电脑上的版本管理工具，每改一次文件就留一个快照，谁改的、什么时候改的都留着。\nGitHub 是把这个仓库搬到网上的网站，别人不用下载，浏览器打开就能看。\n想一起改，就拉一条自己的分支，改完再申请合回主线。仓库里也不一定都是代码，文档、笔记都能放。\n\n【本片画面与配音由 AI 辅助生成】",
+  "full_description_en": "A short, basics-only cut:\nGit is a version control tool on your computer. Every change is saved as a snapshot, so you always know who changed what.\nGitHub is the website that puts those repositories online — anyone can open them in a browser, no download needed.\nTo work together you pull your own branch, then ask to merge it back. And a repository is not only for code: docs and notes live there too.\n\n[Visuals and voiceover were produced with AI assistance.]",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "https://www.youtube.com/embed/U-KExCbyPWA",
+      "url": "https://youtu.be/U-KExCbyPWA"
+    }
+  ]
+}

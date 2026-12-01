@@ -8,9 +8,10 @@
    ============================================================ */
 (function () {
     var TTL = 24 * 3600 * 1000;
-    var DATA_REV = 'r7';   // 数据结构变更时改这里，强制失效旧缓存
+    var DATA_REV = 'r8';   // 数据结构变更时改这里，强制失效旧缓存
     var LIST_URL = 'data/main_video_data.json';
     var DETAIL_BASE = 'data/videos/data/';
+    var SERIES_URL = 'data/series_data.json';
 
     function readCache(key) {
         try {
@@ -30,6 +31,17 @@
         list: function () {
             return fetch(LIST_URL, { cache: 'no-store' }).then(function (r) {
                 if (!r.ok) throw new Error('main_video_data.json ' + r.status);
+                return r.json();
+            }).then(function (arr) {
+                return (Array.isArray(arr) ? arr : []).slice().sort(function (a, b) {
+                    return String(b.date || '').localeCompare(String(a.date || ''));
+                });
+            });
+        },
+        /* 剧集（文件夹）列表，按日期倒序 */
+        series: function () {
+            return fetch(SERIES_URL, { cache: 'no-store' }).then(function (r) {
+                if (!r.ok) throw new Error('series_data.json ' + r.status);
                 return r.json();
             }).then(function (arr) {
                 return (Array.isArray(arr) ? arr : []).slice().sort(function (a, b) {

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ep02",
+    "date": "2026-12-01",
+    "num": "EP02",
+    "title_zh": "GitHub 是什么？不只是程序员的代码网站",
+    "title_en": "What Is GitHub, Really?",
+    "sub_zh": "Git 是工具，GitHub 是网站——一个管记录，一个管共享。",
+    "sub_en": "Git records on your computer, GitHub shares it online.",
+    "cover": "img/ep02-long.jpg",
+    "cover_en": "img/ep02-long-en.jpg"
+  },
+  {
+    "id": "ep01",
+    "date": "2026-11-29",
+    "num": "EP01",
+    "title_zh": "AI 开始研究数学家的难题了？",
+    "title_en": "Can AI really do math research?",
+    "sub_zh": "721 篇研究稿件、373 个主题系列——但稿件数量不等于突破数量。",
+    "sub_en": "721 manuscripts, 373 topic families — but manuscripts are not breakthroughs.",
+    "cover": "img/ep01-long.jpg",
+    "cover_en": "img/ep01-long-en.jpg"
+  }
+]

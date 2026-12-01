@@ -1,0 +1,20 @@
+{
+  "id": "sh-ep02-github-en",
+  "type": "short",
+  "title_zh": "Git vs GitHub in 45 Seconds",
+  "title_en": "Git vs GitHub in 45 Seconds",
+  "date": "2026-12-01",
+  "cover": "img/ep02-short-en.jpg",
+  "duration": "0:43",
+  "hook": "One line: Git records on your computer, GitHub shares it online.",
+  "hook_en": "One line: Git records on your computer, GitHub shares it online.",
+  "full_description": "A short, basics-only cut:\nGit is a version control tool on your computer. Every change is saved as a snapshot, so you always know who changed what.\nGitHub is the website that puts those repositories online — anyone can open them in a browser, no download needed.\nTo work together you pull your own branch, then ask to merge it back. And a repository is not only for code: docs and notes live there too.\n\n[Visuals and voiceover were produced with AI assistance.]",
+  "full_description_en": "A short, basics-only cut:\nGit is a version control tool on your computer. Every change is saved as a snapshot, so you always know who changed what.\nGitHub is the website that puts those repositories online — anyone can open them in a browser, no download needed.\nTo work together you pull your own branch, then ask to merge it back. And a repository is not only for code: docs and notes live there too.\n\n[Visuals and voiceover were produced with AI assistance.]",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "https://www.youtube.com/embed/suFylLjW9po",
+      "url": "https://youtu.be/suFylLjW9po"
+    }
+  ]
+}

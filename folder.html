@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh" data-lang="zh" data-theme="paper"
+      data-title-zh="了了了科学 · 剧集"
+      data-title-en="Lelele Science · Series">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="了了了科学 剧集文件夹 —— 同一期视频的中文横版、中文 Shorts、英文横版、英文 Shorts 都在这里。">
+<title>剧集 · 了了了科学</title>
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<script src="core/theme-init.js?v=10"></script>
+<link rel="stylesheet" href="core/tokens.css?v=10">
+<link rel="stylesheet" href="themes/paper.css">
+<link rel="stylesheet" href="core/base.css?v=10">
+<link rel="stylesheet" href="core/nav.css?v=10">
+<link rel="stylesheet" href="core/video.css?v=10">
+<style>
+.page-rule { height: 1px; background: var(--card-border); margin: 20px 0 24px; }
+.hint { font-size: .8rem; color: var(--text-muted); margin: 0 0 18px; }
+</style>
+</head>
+<body data-page="folder">
+<header class="top-bar" data-topbar></header>
+
+<main class="wrap">
+  <div class="folder-head">
+    <a class="folder-back" href="index.html">
+      <span class="zh-inline">← 全部剧集</span><span class="en-inline">← All series</span>
+    </a>
+    <div class="folder-head__num" id="num"></div>
+    <h1 id="title">…</h1>
+    <p id="sub"></p>
+  </div>
+  <div class="page-rule"></div>
+  <p class="hint">
+    <span class="zh-inline">当前语言的版本排在前面，另一语言的版本排在后面。</span>
+    <span class="en-inline">Videos in your current language come first; the other language follows.</span>
+  </p>
+  <div id="feed">
+    <div class="card skeleton" style="height:260px"></div>
+  </div>
+</main>
+
+<script src="core/config.js?v=10"></script>
+<script src="core/i18n.js?v=10"></script>
+<script src="core/topbar.js?v=10"></script>
+<script src="core/nav.js?v=10"></script>
+<script src="core/footer.js?v=10"></script>
+<script src="core/data.js?v=10"></script>
+<script src="core/feed.js?v=10"></script>
+<script>
+  (function () {
+    var ep = '';
+    try { ep = new URLSearchParams(location.search).get('ep') || ''; } catch (e) {}
+    if (!ep) ep = 'ep01';
+
+    function paint(meta) {
+      var en = window.LG.lang === 'en';
+      var title = en ? (meta.title_en || meta.title_zh) : (meta.title_zh || meta.title_en);
+      var sub = en ? (meta.sub_en || meta.sub_zh) : (meta.sub_zh || meta.sub_en);
+      document.getElementById('num').textContent = meta.num || window.LGFeed.seriesNum(meta.id);
+      document.getElementById('title').textContent = title || '';
+      document.getElementById('sub').textContent = sub || '';
+      document.documentElement.setAttribute('data-title-zh', (title ? title + ' · ' : '') + '了了了科学');
+      document.documentElement.setAttribute('data-title-en', (title ? title + ' · ' : '') + 'Lelele Science');
+      document.title = (title ? title + ' · ' : '') + (en ? 'Lelele Science' : '了了了科学');
+    }
+
+    window.LGFeed.mountFolder({ el: '#feed', ep: ep, onMeta: paint });
+    window.addEventListener('langChanged', function () {
+      window.LG.data.series().then(function (list) {
+        var meta = list.filter(function (s) { return s.id === ep; })[0];
+        if (meta) paint(meta);
+      });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,6 +1,56 @@
 [
   {
+    "id": "ep02-github",
+    "series": "ep02",
+    "lang": "zh",
+    "type": "long",
+    "title_zh": "GitHub 是什么？不只是程序员的代码网站",
+    "title_en": "What Is GitHub, Really? Not Just a Code Site for Programmers",
+    "cover": "img/ep02-long.jpg",
+    "date": "2026-12-01",
+    "duration": "3:28",
+    "featured": true
+  },
+  {
+    "id": "sh-ep02-github-zh",
+    "series": "ep02",
+    "lang": "zh",
+    "type": "short",
+    "title_zh": "Git 和 GitHub 的区别，53 秒讲清楚",
+    "title_en": "Git vs GitHub in 53 seconds",
+    "cover": "img/ep02-short.jpg",
+    "date": "2026-12-01",
+    "duration": "0:53",
+    "featured": true
+  },
+  {
+    "id": "ep02-github-en",
+    "series": "ep02",
+    "lang": "en",
+    "type": "long",
+    "title_zh": "What Is GitHub, Really? It Is Not Just a Code Site for Programmers",
+    "title_en": "What Is GitHub, Really? It Is Not Just a Code Site for Programmers",
+    "cover": "img/ep02-long-en.jpg",
+    "date": "2026-12-01",
+    "duration": "3:28",
+    "featured": true
+  },
+  {
+    "id": "sh-ep02-github-en",
+    "series": "ep02",
+    "lang": "en",
+    "type": "short",
+    "title_zh": "Git vs GitHub in 45 Seconds",
+    "title_en": "Git vs GitHub in 45 Seconds",
+    "cover": "img/ep02-short-en.jpg",
+    "date": "2026-12-01",
+    "duration": "0:43",
+    "featured": true
+  },
+  {
     "id": "ep01-ai-math-en",
+    "series": "ep01",
+    "lang": "en",
     "type": "long",
     "title_zh": "Can AI Really Do Math Research?",
     "title_en": "Can AI Really Do Math Research?",
@@ -11,6 +61,8 @@
   },
   {
     "id": "sh-ep01-ai-math-en",
+    "series": "ep01",
+    "lang": "en",
     "type": "short",
     "title_zh": "Can AI Really Do Math Research? (Shorts)",
     "title_en": "Can AI Really Do Math Research? (Shorts)",
@@ -21,6 +73,8 @@
   },
   {
     "id": "ep01-ai-math",
+    "series": "ep01",
+    "lang": "zh",
     "type": "long",
     "title_zh": "AI 开始研究数学家的难题了？",
     "title_en": "Can AI really do math research?",
@@ -31,6 +85,8 @@
   },
   {
     "id": "sh-ep01-ai-math-zh",
+    "series": "ep01",
+    "lang": "zh",
     "type": "short",
     "title_zh": "AI 开始研究数学家的难题了？（竖版节选）",
     "title_en": "Can AI really do math research? (Shorts cut)",

@@ -61,7 +61,9 @@
     }
 
     function pickSource(d) {
-        var sources = (d.sources || []).filter(function (s) { return s && s.platform; });
+        var all = (d.sources || []).filter(function (s) { return s && s.platform; });
+        /* 只保留真能内嵌播放的源；没上传的平台不再出现在切换条里 */
+        var sources = all.filter(function (s) { return !!normalize(s.platform, s); });
         if (!sources.length) return { sources: [], active: null };
         var saved = '';
         try { saved = localStorage.getItem(PLATFORM_KEY) || ''; } catch (e) {}

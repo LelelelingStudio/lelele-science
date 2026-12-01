@@ -1,0 +1,20 @@
+{
+  "id": "ep02-github-en",
+  "type": "long",
+  "title_zh": "What Is GitHub, Really? It Is Not Just a Code Site for Programmers",
+  "title_en": "What Is GitHub, Really? It Is Not Just a Code Site for Programmers",
+  "date": "2026-12-01",
+  "cover": "img/ep02-long-en.jpg",
+  "duration": "3:28",
+  "hook": "Filed under “programmer stuff”, GitHub behaves more like a shared notebook that remembers every edit.",
+  "hook_en": "Filed under “programmer stuff”, GitHub behaves more like a shared notebook that remembers every edit.",
+  "full_description": "This episode covers three things.\n\nFirst, the difference between Git and GitHub: Git is a version control tool on your computer, GitHub is the website that puts those repositories online. One records, one shares.\n\nSecond, why “final, final two, really final” happens, and how snapshots fix it: every change gets saved, so you always know who changed what and when.\n\nThird, what a repository actually shows you. Anyone can open it in a browser and see what is happening inside a project, no code required. To work together you pull your own branch and ask to merge it back as a pull request. A repository is not always code either — docs and notes live there too — but it is not cloud storage.\n\n[Visuals and voiceover were produced with AI assistance and reviewed by a human.]",
+  "full_description_en": "This episode covers three things.\n\nFirst, the difference between Git and GitHub: Git is a version control tool on your computer, GitHub is the website that puts those repositories online. One records, one shares.\n\nSecond, why “final, final two, really final” happens, and how snapshots fix it: every change gets saved, so you always know who changed what and when.\n\nThird, what a repository actually shows you. Anyone can open it in a browser and see what is happening inside a project, no code required. To work together you pull your own branch and ask to merge it back as a pull request. A repository is not always code either — docs and notes live there too — but it is not cloud storage.\n\n[Visuals and voiceover were produced with AI assistance and reviewed by a human.]",
+  "sources": [
+    {
+      "platform": "youtube",
+      "embed": "https://www.youtube.com/embed/rS2bM878pgg",
+      "url": "https://youtu.be/rS2bM878pgg"
+    }
+  ]
+}
