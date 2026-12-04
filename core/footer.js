@@ -12,7 +12,8 @@
         var zh = window.LG.lang !== 'en';
         var brand = zh ? (site.footerBrandZh || '') : (site.footerBrandEn || '');
         var links = (site.footerLinks || []).map(function (l) {
-            return '<a href="' + l.href + '">' + (zh ? l.zh : l.en) + '</a>';
+            var ext = l.ext ? ' target="_blank" rel="noopener"' : '';
+            return '<a href="' + l.href + '"' + ext + '>' + (zh ? l.zh : l.en) + '</a>';
         }).join('<span>|</span>');
 
         var f = document.createElement('footer');

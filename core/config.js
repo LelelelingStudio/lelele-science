@@ -26,8 +26,15 @@ window.LG_SITE = {
         { zh: 'ℹ️ 关于', en: 'ℹ️ About', href: 'about.html' }
     ],
 
-    /* 页脚：只保留工作室版权，无协议类链接 */
-    footerLinks: [],
+    /* 页脚：版权 + 一条工作室内部产品入口（LelelePages，已审核通过，仅页脚一行） */
+    footerLinks: [
+        {
+            zh: '想把你的作品发到网上？试试 LelelePages →',
+            en: 'Made something? Publish it with LelelePages →',
+            href: 'https://pages.leleleling.site?ref=lelele-science',
+            ext: true
+        }
+    ],
     footerBrandZh: '© 2026 了了了岭工作室 · 了了了科学',
     footerBrandEn: '© 2026 Leleleling Studio · Lelele Science',
 
